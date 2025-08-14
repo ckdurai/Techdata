@@ -1,0 +1,7 @@
+# Ignore paths that contain user-generated content.
+www/node_modules
+www/.env
+www/.next
+www/build
+www/out
+package-lock.json
